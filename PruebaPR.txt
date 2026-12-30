@@ -1,1 +1,2 @@
 11:40 Esto es un archivo de texto para una prueba de un pull request:
+11:47 Esto es una nueva linea de cambio.
